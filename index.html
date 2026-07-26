@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Windows XP Professional - Atul Pachnure Edition, an interactive Data Analyst & Python Developer portfolio." />
+  <title>Windows XP Professional - Atul Pachnure Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="bootScreen" class="boot-screen">
+    <div class="crt-line"></div>
+    <div class="boot-logo">
+      <span>Microsoft</span>
+      <strong>Windows XP</strong>
+      <em>Professional</em>
+    </div>
+    <p class="boot-edition">Loading Atul Pachnure Professional Edition</p>
+    <div class="boot-loader"><span></span></div>
+  </div>
+
+  <div id="desktop" class="desktop" aria-label="Windows XP desktop">
+    <div class="desktop-icons" id="desktopIcons"></div>
+
+    <button class="xp-command-hint" type="button" data-open="terminal">
+      C:\&gt; type help
+    </button>
+
+    <div id="windowLayer" class="window-layer"></div>
+
+    <nav id="startMenu" class="start-menu" aria-label="Start menu">
+      <div class="start-user">
+        <div class="user-avatar">AP</div>
+        <div>
+          <strong>ATUL PACHNURE</strong>
+          <span>Data Analyst & Python Developer</span>
+        </div>
+      </div>
+      <div class="start-columns">
+        <div class="start-left">
+          <button data-open="projects">Programs</button>
+          <button data-open="projects">Projects</button>
+          <button data-open="resume">Resume</button>
+          <button data-open="experience">Experience</button>
+          <button data-open="education">Education</button>
+          <button data-open="contact">Contact</button>
+        </div>
+        <div class="start-right">
+          <button data-open="about">My Computer</button>
+          <button data-open="shooter">Games (Classic Snake)</button>
+          <button data-open="skills">Control Panel</button>
+          <button data-open="social">Internet</button>
+          <button data-open="lessons">Recycle Bin</button>
+          <button data-open="winver">Run winver</button>
+        </div>
+      </div>
+      <div class="start-bottom">
+        <button data-command="shutdown">Shutdown</button>
+      </div>
+    </nav>
+
+    <footer class="taskbar">
+      <button id="startButton" class="start-button" type="button">
+        <span class="start-orb"></span>
+        Start
+      </button>
+      <div id="taskbarApps" class="taskbar-apps"></div>
+      <div class="system-tray">
+        <button data-open="social" title="GitHub" class="tray-btn gh">G</button>
+        <button data-open="social" title="LinkedIn" class="tray-btn li">in</button>
+        <button data-open="contact" title="Email" class="tray-btn mail">@</button>
+        <span title="Network" class="tray-icon">📶</span>
+        <span title="Windows Security" class="tray-icon">🛡️</span>
+        <time id="clock">--:--</time>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
