@@ -16,14 +16,13 @@ const PROJECTS = [
     folder: "Olist E-Commerce Analysis",
     title: "OlistAnalysis.exe",
     image: "assets/thumbs/olist.jpeg",
-    tags: ["Python", "SQL", "Power BI", "Data Analysis"],
+    tags: ["Python", "PostgreSQL", "Power BI", "DAX"],
     features: [
-      "Analyzed 96K+ orders across 9 tables; built RFM & cohort analysis",
-      "97% one-time buyer rate identified",
-      "Found late deliveries cause 40% review score drop (4.29→2.57)",
-      "Electronics identified as top revenue-at-risk (R$3.8M)"
+      "Analyzed a multi-table relational dataset of 96,000+ customer orders to evaluate purchasing behavior, logistics bottlenecks, and revenue growth",
+      "Implemented RFM segmentation and cohort retention analysis to identify high-value customer clusters and seasonal drop-off rates",
+      "Developed an end-to-end Power BI report pinpointing delivery delay patterns, with recommendations to mitigate a key driver of customer dissatisfaction"
     ],
-    body: "Comprehensive customer and revenue analysis for Olist e-commerce using Python and SQL, with actionable Power BI dashboards.",
+    body: "Olist E-Commerce Customer & Revenue Analysis using Python, PostgreSQL, Power BI, and DAX across 96,000+ customer orders.",
     screenshots: [
       { src: "assets/thumbs/olist.jpeg", label: "Olist Overview Dashboard" },
       { src: "outputs/olist/monthly_trend.png", label: "Monthly Revenue & Order Trend" },
@@ -38,6 +37,19 @@ const PROJECTS = [
       { src: "outputs/olist/state_analysis.png", label: "State-Wise Sales Analysis" },
       { src: "outputs/olist/payment_distribution.png", label: "Payment Method Distribution" }
     ]
+  },
+  {
+    id: "banking_churn",
+    folder: "Banking Churn & BI Dashboard",
+    title: "BankingChurnBI.exe",
+    image: "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230b2b6b'/%3E%3Cstop offset='100%25' stop-color='%23185adb'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='url(%23g)'/%3E%3Crect x='36' y='36' width='568' height='288' rx='10' fill='rgba(255,255,255,0.08)' stroke='rgba(255,255,255,0.22)'/%3E%3Ctext x='64' y='88' fill='%23f2c811' font-family='Tahoma,Arial,sans-serif' font-size='20' font-weight='700'%3EPOWER BI %C2%B7 CHURN INTELLIGENCE%3C/text%3E%3Ctext x='64' y='124' fill='%23ffffff' font-family='Tahoma,Arial,sans-serif' font-size='26' font-weight='700'%3EBanking Customer Churn %26 BI Dashboard%3C/text%3E%3Crect x='64' y='156' width='156' height='74' rx='6' fill='rgba(255,255,255,0.12)'/%3E%3Ctext x='80' y='186' fill='%23a9c8ff' font-family='Tahoma,Arial,sans-serif' font-size='13'%3ECUSTOMERS ANALYZED%3C/text%3E%3Ctext x='80' y='215' fill='%23ffffff' font-family='Tahoma,Arial,sans-serif' font-size='24' font-weight='700'%3E10,000+%3C/text%3E%3Crect x='240' y='156' width='156' height='74' rx='6' fill='rgba(255,255,255,0.12)'/%3E%3Ctext x='256' y='186' fill='%23a9c8ff' font-family='Tahoma,Arial,sans-serif' font-size='13'%3ECORE STACK%3C/text%3E%3Ctext x='256' y='215' fill='%23f2c811' font-family='Tahoma,Arial,sans-serif' font-size='18' font-weight='700'%3EPower BI %C2%B7 DAX%3C/text%3E%3Crect x='416' y='156' width='160' height='74' rx='6' fill='rgba(255,255,255,0.12)'/%3E%3Ctext x='432' y='186' fill='%23a9c8ff' font-family='Tahoma,Arial,sans-serif' font-size='13'%3EANALYTICS%3C/text%3E%3Ctext x='432' y='215' fill='%236ef3a5' font-family='Tahoma,Arial,sans-serif' font-size='18' font-weight='700'%3ESQL %C2%B7 Python%3C/text%3E%3Crect x='64' y='254' width='512' height='40' rx='6' fill='rgba(0,0,0,0.22)'/%3E%3Ctext x='80' y='279' fill='%23e2ecff' font-family='Tahoma,Arial,sans-serif' font-size='14'%3EDAX Measures %E2%80%A2 Cohort Tracking %E2%80%A2 Churn-Risk Behavioral Metrics%3C/text%3E%3C/svg%3E",
+    tags: ["Python", "SQL", "Power BI", "DAX", "Scikit-learn"],
+    features: [
+      "Built an interactive churn intelligence dashboard analyzing customer transaction history, product adoption, and demographic segments",
+      "Extracted and transformed 10,000+ customer records using SQL and Pandas, engineering key churn-risk behavioral metrics",
+      "Designed DAX measures and cohort tracking views to help account management teams proactively target high-risk accounts and support retention strategies"
+    ],
+    body: "Interactive banking customer churn intelligence dashboard powered by SQL, Python (Pandas, Scikit-learn), Power BI, and DAX."
   },
   {
     id: "codeprism",
@@ -190,21 +202,23 @@ const EXPERIENCES = [
     role: "Data Analyst",
     location: "Pune, Maharashtra",
     dates: "Jan 2024 – Present",
-    tags: ["SQL", "Python", "Power BI", "Tableau", "DAX", "Power Query", "ETL"],
+    tags: ["Power BI", "DAX", "Power Query", "SQL", "Python", "ETL", "Tableau", "Agile"],
     bullets: [
-      "Analyzed business data using SQL & Python; built interactive Power BI KPI dashboards for stakeholders.",
-      "Wrote complex SQL queries (CTEs, subqueries, window functions, stored procedures) & optimized database query latency.",
-      "Developed Python ETL workflows to consolidate enterprise data sources into centralized reporting databases.",
-      "Generated executive BI reports, performed EDA, and participated in Agile sprint ceremonies."
+      "Designed, built, and deployed 10+ interactive Power BI dashboards tracking core operational KPIs, supporting data-driven decision-making for executive leadership.",
+      "Engineered end-to-end automated ETL pipelines using Python and SQL, eliminating manual spreadsheet updates and reducing recurring reporting turnaround time by 35%.",
+      "Authored and tuned complex SQL queries (CTEs, window functions, stored procedures) across large-scale relational databases, improving query runtime by 25% for high-frequency reports.",
+      "Collaborated with cross-functional business stakeholders to gather technical specifications and translate raw business questions into scalable data models and analytics workflows.",
+      "Implemented data cleansing, profiling, and validation routines in Python, boosting reporting accuracy and data consistency across disparate enterprise sources.",
+      "Championed Agile practices (Sprint Planning, Stand-ups, Retrospectives) to deliver analytics solutions, ad-hoc research, and trend analyses ahead of sprint deadlines."
     ]
   }
 ];
 
 const SKILLS = {
-  "Data Analytics & BI": [["Power BI", 94], ["Tableau", 88], ["Advanced Excel", 92], ["Power Query", 90], ["DAX Modeling", 88], ["EDA & Profiling", 94]],
-  "SQL & Databases": [["SQL (CTEs/Joins)", 95], ["MySQL", 90], ["PostgreSQL", 88], ["SQLite", 86], ["MongoDB", 78], ["Query Tuning", 88]],
-  "Python & Engineering": [["Core Python", 95], ["ETL Pipelines", 90], ["Pandas & NumPy", 92], ["Django", 85], ["FastAPI / Flask", 88], ["Data Wrangling", 90]],
-  "Tools & Methodologies": [["Git & GitHub", 92], ["Jupyter & VS Code", 90], ["Streamlit", 88], ["Linux & Postman", 84], ["Agile / Scrum", 90], ["SDLC", 88]]
+  "Business Intelligence & Analytics": [["Power BI (DAX, Power Query)", 95], ["Tableau", 88], ["Advanced Excel (Pivot Tables)", 92], ["Data Modeling", 90], ["KPI Development", 94]],
+  "Languages & Databases": [["Python (Pandas, NumPy, Scikit-learn)", 94], ["SQL & PL/SQL", 95], ["PostgreSQL", 90], ["MySQL", 90], ["SQLite", 86], ["MongoDB", 78]],
+  "Analytics Methodologies": [["Exploratory Data Analysis (EDA)", 95], ["Cohort Analysis", 92], ["RFM Segmentation", 92], ["Statistical Modeling", 86], ["Data Profiling & Validation", 92]],
+  "Tools & Frameworks": [["Git / GitHub", 92], ["Jupyter Notebook", 92], ["VS Code", 90], ["Streamlit", 88], ["REST APIs", 86], ["Linux", 84]]
 };
 
 const state = {
@@ -292,6 +306,33 @@ function renderIcons() {
   });
 }
 
+function getDesktopBounds() {
+  const w = windowLayer?.clientWidth || window.innerWidth;
+  const h = windowLayer?.clientHeight || Math.max(260, window.innerHeight - 40);
+  return { w, h };
+}
+
+function fitWindowToBounds(win, desired = {}) {
+  if (window.innerWidth <= 820 || win.classList.contains("maximized")) return;
+  const bounds = getDesktopBounds();
+  const desiredW = desired.w ?? (parseFloat(win.style.width) || 720);
+  const desiredH = desired.h ?? (parseFloat(win.style.height) || 470);
+  const margin = 8;
+
+  const w = Math.min(desiredW, Math.max(320, bounds.w - margin * 2));
+  const h = Math.min(desiredH, Math.max(220, bounds.h - margin * 2));
+
+  const rawX = desired.x ?? (parseFloat(win.style.left) || 260);
+  const rawY = desired.y ?? (parseFloat(win.style.top) || 32);
+  const x = Math.max(margin, Math.min(rawX, Math.max(margin, bounds.w - w - margin)));
+  const y = Math.max(margin, Math.min(rawY, Math.max(margin, bounds.h - h - margin)));
+
+  win.style.width = `${w}px`;
+  win.style.height = `${h}px`;
+  win.style.left = `${x}px`;
+  win.style.top = `${y}px`;
+}
+
 function makeDraggable(node, handle) {
   if (window.innerWidth <= 820) return; // Disable dragging on mobile
   let dragging = false;
@@ -331,8 +372,11 @@ function makeDraggable(node, handle) {
         hasMoved = true;
         try { handle.setPointerCapture(event.pointerId); } catch {}
       }
-      node.style.left = `${Math.max(0, initialX + dx)}px`;
-      node.style.top = `${Math.max(0, initialY + dy)}px`;
+      const bounds = getDesktopBounds();
+      const maxX = Math.max(0, bounds.w - (node.classList.contains("xp-window") ? 80 : node.offsetWidth || 92));
+      const maxY = Math.max(0, bounds.h - (node.classList.contains("xp-window") ? 32 : node.offsetHeight || 80));
+      node.style.left = `${Math.max(0, Math.min(initialX + dx, maxX))}px`;
+      node.style.top = `${Math.max(0, Math.min(initialY + dy, maxY))}px`;
     }
   });
 
@@ -371,9 +415,10 @@ function toggleMaximize(win) {
   } else {
     win.classList.remove("maximized");
     win.style.left = win.dataset.prevLeft || "100px";
-    win.style.top = win.dataset.prevTop || "50px";
+    win.style.top = win.dataset.prevTop || "32px";
     win.style.width = win.dataset.prevWidth || "720px";
     win.style.height = win.dataset.prevHeight || "470px";
+    fitWindowToBounds(win);
 
     if (maxBtn) {
       maxBtn.innerHTML = "□";
@@ -386,6 +431,7 @@ function windowTemplate(id, title, content, size = {}) {
   if (state.windows.has(id)) {
     const existing = state.windows.get(id);
     existing.classList.remove("minimized");
+    fitWindowToBounds(existing);
     focusWindow(existing);
     return existing;
   }
@@ -393,10 +439,13 @@ function windowTemplate(id, title, content, size = {}) {
   const win = document.createElement("section");
   win.className = "xp-window";
   win.dataset.id = id;
-  win.style.width = `${size.w || 720}px`;
-  win.style.height = `${size.h || 470}px`;
-  win.style.left = `${size.x || 260 + state.windows.size * 26}px`;
-  win.style.top = `${size.y || 70 + state.windows.size * 22}px`;
+  const openCount = state.windows.size;
+  const desired = {
+    w: size.w || 720,
+    h: size.h || 470,
+    x: size.x ?? (240 + openCount * 24),
+    y: size.y ?? (32 + openCount * 22)
+  };
   win.innerHTML = `
     <header class="title-bar">
       <span class="title-text"><span>🪟</span>${title}</span>
@@ -411,6 +460,7 @@ function windowTemplate(id, title, content, size = {}) {
 
   windowLayer.appendChild(win);
   state.windows.set(id, win);
+  fitWindowToBounds(win, desired);
   const titleBar = $(".title-bar", win);
   makeDraggable(win, titleBar);
   titleBar.addEventListener("dblclick", (e) => {
@@ -1136,6 +1186,7 @@ function openPlaneShooter() {
 }
 
 function openSnakeGame() {
+  const alreadyOpen = state.windows.has("shooter");
   const win = windowTemplate("shooter", "Classic Snake.exe", `
     <div class="snake-container">
       <div class="snake-header">
@@ -1145,11 +1196,11 @@ function openSnakeGame() {
       <canvas id="snakeCanvas" width="400" height="320"></canvas>
       <div class="snake-controls">
         <div class="dpad">
-          <button id="btnUp" type="button">▲</button>
+          <button id="btnUp" type="button" aria-label="Move Up">▲</button>
           <div class="dpad-row">
-            <button id="btnLeft" type="button">◀</button>
-            <button id="btnDown" type="button">▼</button>
-            <button id="btnRight" type="button">▶</button>
+            <button id="btnLeft" type="button" aria-label="Move Left">◀</button>
+            <button id="btnDown" type="button" aria-label="Move Down">▼</button>
+            <button id="btnRight" type="button" aria-label="Move Right">▶</button>
           </div>
         </div>
         <div class="game-btn-group">
@@ -1157,7 +1208,12 @@ function openSnakeGame() {
         </div>
       </div>
     </div>
-  `, { w: 460, h: 500 });
+  `, { w: 460, h: 520 });
+
+  if (alreadyOpen && win.dataset.snakeInitialized === "true") {
+    return;
+  }
+  win.dataset.snakeInitialized = "true";
 
   const canvas = $("#snakeCanvas", win);
   if (!canvas) return;
@@ -1172,18 +1228,40 @@ function openSnakeGame() {
   let snake = [{ x: 10, y: 10 }, { x: 9, y: 10 }, { x: 8, y: 10 }];
   let dx = 1;
   let dy = 0;
+  let dirQueue = [];
   let food = { x: 15, y: 10 };
   let score = 0;
   let highScore = parseInt(localStorage.getItem("xp_snake_highscore") || "0", 10);
   let gameInterval = null;
   let isRunning = false;
+  let isGameOver = false;
+
+  function queueDirection(nextDx, nextDy) {
+    if (!isRunning) return;
+    const last = dirQueue.length > 0 ? dirQueue[dirQueue.length - 1] : { dx, dy };
+    if ((nextDx === -last.dx && nextDy === -last.dy) || (nextDx === last.dx && nextDy === last.dy)) {
+      return;
+    }
+    if (dirQueue.length < 2) {
+      dirQueue.push({ dx: nextDx, dy: nextDy });
+    }
+  }
 
   function placeFood() {
-    food.x = Math.floor(Math.random() * cols);
-    food.y = Math.floor(Math.random() * rows);
-    if (snake.some(segment => segment.x === food.x && segment.y === food.y)) {
-      placeFood();
+    const occupied = new Set(snake.map(s => `${s.x},${s.y}`));
+    const freeCells = [];
+    for (let x = 0; x < cols; x++) {
+      for (let y = 0; y < rows; y++) {
+        if (!occupied.has(`${x},${y}`)) {
+          freeCells.push({ x, y });
+        }
+      }
     }
+    if (freeCells.length === 0) {
+      gameOver(true);
+      return;
+    }
+    food = freeCells[Math.floor(Math.random() * freeCells.length)];
   }
 
   function draw() {
@@ -1220,7 +1298,7 @@ function openSnakeGame() {
     });
     ctx.shadowBlur = 0;
 
-    if (!isRunning && score === 0) {
+    if (!isRunning && !isGameOver) {
       ctx.fillStyle = "rgba(0,0,0,0.65)";
       ctx.fillRect(0, 0, canvas.width, canvas.height);
       ctx.fillStyle = "#00ff66";
@@ -1232,6 +1310,13 @@ function openSnakeGame() {
 
   function tick() {
     if (!isRunning) return;
+
+    if (dirQueue.length > 0) {
+      const nextDir = dirQueue.shift();
+      dx = nextDir.dx;
+      dy = nextDir.dy;
+    }
+
     const head = { x: snake[0].x + dx, y: snake[0].y + dy };
 
     if (head.x < 0) head.x = cols - 1;
@@ -1239,14 +1324,17 @@ function openSnakeGame() {
     if (head.y < 0) head.y = rows - 1;
     if (head.y >= rows) head.y = 0;
 
-    if (snake.some(segment => segment.x === head.x && segment.y === head.y)) {
-      gameOver();
+    const willEat = head.x === food.x && head.y === food.y;
+    const bodyToCheck = willEat ? snake : snake.slice(0, -1);
+
+    if (bodyToCheck.some(segment => segment.x === head.x && segment.y === head.y)) {
+      gameOver(false);
       return;
     }
 
     snake.unshift(head);
 
-    if (head.x === food.x && head.y === food.y) {
+    if (willEat) {
       score += 10;
       if (score > highScore) {
         highScore = score;
@@ -1258,18 +1346,23 @@ function openSnakeGame() {
     }
 
     scoreEl.textContent = `Score: ${score} | High: ${highScore}`;
-    draw();
+    if (isRunning) draw();
   }
 
-  function gameOver() {
+  function gameOver(won = false) {
     isRunning = false;
-    if (gameInterval) clearInterval(gameInterval);
+    isGameOver = true;
+    if (gameInterval) {
+      clearInterval(gameInterval);
+      gameInterval = null;
+    }
+    draw();
     ctx.fillStyle = "rgba(0,0,0,0.75)";
     ctx.fillRect(0, 0, canvas.width, canvas.height);
-    ctx.fillStyle = "#ff3333";
+    ctx.fillStyle = won ? "#00ff66" : "#ff3333";
     ctx.font = "bold 20px monospace";
     ctx.textAlign = "center";
-    ctx.fillText("GAME OVER!", canvas.width / 2, canvas.height / 2 - 10);
+    ctx.fillText(won ? "YOU WIN!" : "GAME OVER!", canvas.width / 2, canvas.height / 2 - 10);
     ctx.fillStyle = "#ffffff";
     ctx.font = "14px monospace";
     ctx.fillText(`Final Score: ${score}`, canvas.width / 2, canvas.height / 2 + 15);
@@ -1280,34 +1373,41 @@ function openSnakeGame() {
     snake = [{ x: 10, y: 10 }, { x: 9, y: 10 }, { x: 8, y: 10 }];
     dx = 1;
     dy = 0;
+    dirQueue = [];
     score = 0;
+    isGameOver = false;
     isRunning = true;
     placeFood();
     scoreEl.textContent = `Score: ${score} | High: ${highScore}`;
-    gameInterval = setInterval(tick, 100);
+    draw();
+    gameInterval = setInterval(tick, 110);
   }
 
   startBtn.addEventListener("click", startGame);
 
   const handleKey = (e) => {
-    if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "w", "a", "s", "d"].includes(e.key)) {
+    if (!state.windows.has("shooter") || win.classList.contains("minimized")) return;
+    if (e.target && e.target.closest("input, textarea, [contenteditable]")) return;
+
+    const key = e.key.toLowerCase();
+    if (["arrowup", "arrowdown", "arrowleft", "arrowright", "w", "a", "s", "d"].includes(key)) {
       e.preventDefault();
     }
-    if ((e.key === "ArrowUp" || e.key === "w") && dy !== 1) { dx = 0; dy = -1; }
-    else if ((e.key === "ArrowDown" || e.key === "s") && dy !== -1) { dx = 0; dy = 1; }
-    else if ((e.key === "ArrowLeft" || e.key === "a") && dx !== 1) { dx = -1; dy = 0; }
-    else if ((e.key === "ArrowRight" || e.key === "d") && dx !== -1) { dx = 1; dy = 0; }
+    if (key === "arrowup" || key === "w") queueDirection(0, -1);
+    else if (key === "arrowdown" || key === "s") queueDirection(0, 1);
+    else if (key === "arrowleft" || key === "a") queueDirection(-1, 0);
+    else if (key === "arrowright" || key === "d") queueDirection(1, 0);
   };
 
   window.addEventListener("keydown", handleKey);
 
-  $("#btnUp", win)?.addEventListener("click", () => { if (dy !== 1) { dx = 0; dy = -1; } });
-  $("#btnDown", win)?.addEventListener("click", () => { if (dy !== -1) { dx = -1; dy = 1; } });
-  $("#btnLeft", win)?.addEventListener("click", () => { if (dx !== 1) { dx = -1; dy = 0; } });
-  $("#btnRight", win)?.addEventListener("click", () => { if (dx !== -1) { dx = 1; dy = 0; } });
+  $("#btnUp", win)?.addEventListener("click", () => queueDirection(0, -1));
+  $("#btnDown", win)?.addEventListener("click", () => queueDirection(0, 1));
+  $("#btnLeft", win)?.addEventListener("click", () => queueDirection(-1, 0));
+  $("#btnRight", win)?.addEventListener("click", () => queueDirection(1, 0));
 
   const cleanup = setInterval(() => {
-    if (!state.windows.has("shooter") && !state.windows.has("game")) {
+    if (!state.windows.has("shooter")) {
       isRunning = false;
       if (gameInterval) clearInterval(gameInterval);
       window.removeEventListener("keydown", handleKey);
@@ -1352,16 +1452,29 @@ function openAbout() {
       <h2>System Status: Atul.exe is Online 🚀</h2>
       <div class="summary-box">
         <h3>PROFESSIONAL SUMMARY</h3>
-        <p>Results-driven <strong>Data Analyst with 2.5+ years of experience</strong> in data analytics, business intelligence, SQL-based reporting, dashboard development, ETL processes, and Python programming. Experienced in transforming raw business data into actionable insights using <strong>SQL, Python, Power BI, Tableau, and Advanced Excel</strong>.</p>
+        <p>Results-driven <strong>Data Analyst &amp; Power BI Developer with 2.5+ years of experience</strong> in business intelligence, SQL-based reporting, automated ETL pipelines, and exploratory data analysis. Proven track record of building executive-level <strong>Power BI dashboards</strong>, optimizing complex relational database queries, and using <strong>Python</strong> to automate repetitive analytics workflows. Adept at translating complex datasets into actionable business strategies that drive retention and operational efficiency.</p>
       </div>
       <div class="xp-highlights-grid">
-        <div class="highlight-card">🏢 <strong>Current Role:</strong> Data Analyst @ Wipro Limited</div>
-        <div class="highlight-card">📊 <strong>BI & Visualization:</strong> Power BI, Tableau, DAX, Power Query</div>
-        <div class="highlight-card">🗄️ <strong>Databases & ETL:</strong> SQL, CTEs, Joins, PostgreSQL, MySQL, ETL</div>
-        <div class="highlight-card">🎓 <strong>Education:</strong> BCS (2023)</div>
+        <div class="highlight-card">🏢 <strong>Current Role:</strong> Data Analyst @ Wipro Limited (Pune, India)</div>
+        <div class="highlight-card">📊 <strong>BI & Visualization:</strong> Power BI (DAX, Power Query), Tableau, Advanced Excel</div>
+        <div class="highlight-card">🗄️ <strong>Databases & ETL:</strong> Python, SQL, PL/SQL, PostgreSQL, MySQL, SQLite, MongoDB</div>
+        <div class="highlight-card">🎓 <strong>Education:</strong> BCS (2023) · Power BI, Python, SQL & AI Certified</div>
       </div>
     </article>
   `, { w: 740, h: 500 });
+}
+
+const EMAIL_ADDRESS = "pachnureatul0@gmail.com";
+
+function gmailComposeUrl(subject = "", body = "") {
+  const params = new URLSearchParams({
+    view: "cm",
+    fs: "1",
+    to: EMAIL_ADDRESS
+  });
+  if (subject) params.set("su", subject);
+  if (body) params.set("body", body);
+  return `https://mail.google.com/mail/?${params.toString()}`;
 }
 
 function openResume() {
@@ -1375,43 +1488,66 @@ function openResume() {
         <div class="resume-header">
           <h2>ATUL PACHNURE</h2>
           <p class="resume-contacts">
-            📧 <a href="mailto:atulsp48@gmail.com">atulsp48@gmail.com</a> &nbsp;|&nbsp; 
-            📞 <a href="tel:+919579238960">(+91) 9579238960</a> &nbsp;|&nbsp; 
-            🔗 <a href="https://linkedin.com/in/atul-pachnure" target="_blank">LinkedIn</a> &nbsp;|&nbsp; 
+            📍 Pune, Maharashtra, India &nbsp;|&nbsp;
+            📧 <a href="${gmailComposeUrl()}" target="_blank" rel="noopener noreferrer">${EMAIL_ADDRESS}</a> &nbsp;|&nbsp;
+            📞 <a href="tel:+919579238960">+91 9579238960</a> &nbsp;|&nbsp;
+            🔗 <a href="https://linkedin.com/in/atul-pachnure" target="_blank">LinkedIn</a> &nbsp;|&nbsp;
             💻 <a href="https://github.com/chinnu48" target="_blank">GitHub</a>
           </p>
         </div>
 
         <section class="resume-section">
           <h3>PROFESSIONAL SUMMARY</h3>
-          <p>Results-driven Data Analyst with 2.5+ years of experience in data analytics, business intelligence, SQL-based reporting, dashboard development, ETL processes, and Python programming. Experienced in transforming raw business data into actionable insights using SQL, Python, Power BI, Tableau, and Advanced Excel.</p>
+          <p>Results-driven Data Analyst &amp; Power BI Developer with 2.5+ years of experience in business intelligence, SQL-based reporting, automated ETL pipelines, and exploratory data analysis. Proven track record of building executive-level Power BI dashboards, optimizing complex relational database queries, and using Python to automate repetitive analytics workflows. Adept at translating complex datasets into actionable business strategies that drive retention and operational efficiency.</p>
         </section>
 
         <section class="resume-section">
-          <h3>WORK EXPERIENCE</h3>
+          <h3>TECHNICAL SKILLS</h3>
+          <p><strong>Languages &amp; Databases:</strong> Python (Pandas, NumPy, Scikit-learn), SQL, PL/SQL, PostgreSQL, MySQL, SQLite, MongoDB</p>
+          <p><strong>Business Intelligence &amp; Analytics:</strong> Power BI (DAX, Power Query), Tableau, Advanced Excel (Pivot Tables), Data Modeling, KPI Development</p>
+          <p><strong>Analytics Methodologies:</strong> Exploratory Data Analysis (EDA), Cohort Analysis, RFM Segmentation, Statistical Modeling, Data Profiling &amp; Validation</p>
+          <p><strong>Tools &amp; Frameworks:</strong> Git/GitHub, Jupyter Notebook, VS Code, Streamlit, REST APIs, Linux</p>
+        </section>
+
+        <section class="resume-section">
+          <h3>PROFESSIONAL EXPERIENCE</h3>
           <div class="job-item">
-            <strong>Data Analyst | Wipro Limited</strong> <span class="job-date">Jan 2024 – Present (Pune, Maharashtra)</span>
+            <strong>Data Analyst | Wipro Limited – Pune, Maharashtra</strong> <span class="job-date">Jan 2024 – Present</span>
             <ul class="xp-list">
-              <li>✓ Analyzed business data using SQL & Python; built interactive Power BI KPI dashboards for stakeholders.</li>
-              <li>✓ Wrote complex SQL queries (CTEs, subqueries, window functions, stored procedures) & optimized database query latency.</li>
-              <li>✓ Developed Python ETL workflows to consolidate enterprise data sources into centralized reporting databases.</li>
-              <li>✓ Generated executive BI reports, performed EDA, and participated in Agile sprint ceremonies.</li>
+              <li>✓ Designed, built, and deployed 10+ interactive Power BI dashboards tracking core operational KPIs, supporting data-driven decision-making for executive leadership.</li>
+              <li>✓ Engineered end-to-end automated ETL pipelines using Python and SQL, eliminating manual spreadsheet updates and reducing recurring reporting turnaround time by 35%.</li>
+              <li>✓ Authored and tuned complex SQL queries (CTEs, window functions, stored procedures) across large-scale relational databases, improving query runtime by 25% for high-frequency reports.</li>
+              <li>✓ Collaborated with cross-functional business stakeholders to gather technical specifications and translate raw business questions into scalable data models and analytics workflows.</li>
+              <li>✓ Implemented data cleansing, profiling, and validation routines in Python, boosting reporting accuracy and data consistency across disparate enterprise sources.</li>
+              <li>✓ Championed Agile practices (Sprint Planning, Stand-ups, Retrospectives) to deliver analytics solutions, ad-hoc research, and trend analyses ahead of sprint deadlines.</li>
             </ul>
           </div>
         </section>
 
         <section class="resume-section">
-          <h3>TECHNICAL SKILLS</h3>
-          <p><strong>Programming Languages:</strong> Python (Advanced), SQL, PL/SQL</p>
-          <p><strong>Data Analytics & BI:</strong> Data Cleaning, Exploratory Data Analysis (EDA), Data Profiling, Statistical Analysis, Data Wrangling, Feature Engineering, Data Validation, Data Transformation, Business Intelligence, Power BI, Tableau, Advanced Excel, Pivot Tables, Power Query, DAX, Dashboard Development, Interactive Reports, Data Modeling</p>
-          <p><strong>Databases & Data Engineering:</strong> SQL, MySQL, PostgreSQL, SQLite, MongoDB, ETL Pipelines, Data Extraction, Data Transformation, Data Loading</p>
-          <p><strong>Tools & Platforms:</strong> Git, GitHub, Jupyter Notebook, VS Code, Streamlit, Linux, Postman</p>
-          <p><strong>Methodologies:</strong> Agile, Scrum, SDLC, Business Analysis, Data Governance</p>
+          <h3>PROJECTS</h3>
+          <div class="job-item">
+            <strong>Olist E-Commerce Customer &amp; Revenue Analysis</strong> <em>(Python, PostgreSQL, Power BI, DAX)</em>
+            <ul class="xp-list">
+              <li>✓ Analyzed a multi-table relational dataset of 96,000+ customer orders to evaluate purchasing behavior, logistics bottlenecks, and revenue growth.</li>
+              <li>✓ Implemented RFM segmentation and cohort retention analysis to identify high-value customer clusters and seasonal drop-off rates.</li>
+              <li>✓ Developed an end-to-end Power BI report pinpointing delivery delay patterns, with recommendations to mitigate a key driver of customer dissatisfaction.</li>
+            </ul>
+          </div>
+          <div class="job-item">
+            <strong>Banking Customer Churn &amp; BI Dashboard</strong> <em>(Python, SQL, Power BI, DAX, Scikit-learn)</em>
+            <ul class="xp-list">
+              <li>✓ Built an interactive churn intelligence dashboard analyzing customer transaction history, product adoption, and demographic segments.</li>
+              <li>✓ Extracted and transformed 10,000+ customer records using SQL and Pandas, engineering key churn-risk behavioral metrics.</li>
+              <li>✓ Designed DAX measures and cohort tracking views to help account management teams proactively target high-risk accounts and support retention strategies.</li>
+            </ul>
+          </div>
         </section>
 
         <section class="resume-section">
-          <h3>EDUCATION</h3>
-          <p><strong>Bachelor of Computer Science (BCS)</strong> — MGM's College of Computer Science & IT (2023)</p>
+          <h3>EDUCATION &amp; CERTIFICATIONS</h3>
+          <p><strong>Bachelor of Computer Science (BCS)</strong> — MGM's College of Computer Science &amp; IT (2023)</p>
+          <p><strong>Certifications:</strong> Power BI | Python for Data Analysis | SQL for Data Analytics | Artificial Intelligence</p>
         </section>
       </div>
     </div>
@@ -1453,13 +1589,20 @@ function openExperience() {
 }
 
 function openEducation() {
-  windowTemplate("education", "Education Records.exe", `
+  windowTemplate("education", "Education & Certifications.exe", `
     <div class="explorer">
-      <aside class="explorer-left"><h3>Folders</h3><div class="folder-item active">📁 Degrees</div></aside>
+      <aside class="explorer-left"><h3>Folders</h3><div class="folder-item active">📁 Degrees &amp; Certs</div></aside>
       <main class="explorer-right">
         <section class="xp-panel">
           <h2>Bachelor of Computer Science (BCS)</h2>
-          <p>MGM's College of Computer Science & IT · 2023</p>
+          <p>MGM's College of Computer Science &amp; IT · 2023</p>
+          <h3>Certifications</h3>
+          <ul class="xp-list">
+            <li>✓ Power BI</li>
+            <li>✓ Python for Data Analysis</li>
+            <li>✓ SQL for Data Analytics</li>
+            <li>✓ Artificial Intelligence</li>
+          </ul>
         </section>
       </main>
     </div>
@@ -1611,27 +1754,39 @@ Dashboard: streamlit run app.py</pre>`
     </div>
   ` : '';
 
-  windowTemplate(project.id, project.title, `
+  const alreadyOpen = state.windows.has(project.id);
+  const win = windowTemplate(project.id, project.title, `
     <div class="xp-toolbar">
       <button class="xp-button" data-viewer="prev" ${screenshots.length <= 1 ? 'disabled' : ''}>◀ Previous</button>
       <button class="xp-button" data-viewer="next" ${screenshots.length <= 1 ? 'disabled' : ''}>Next ▶</button>
       <button class="xp-button" data-viewer="home">Main Cover</button>
+      <button class="xp-button" data-viewer="zoom" title="Toggle 100% Full Size">🔍 Full Size</button>
       <span class="shot-info-badge" data-viewer-info>[1/${screenshots.length}] ${screenshots[0].label}</span>
     </div>
-    <div class="modal-image-container">
-      <img class="preview-image modal-preview-img" data-viewer-image src="${screenshots[0].src}" alt="${project.folder} screenshot">
+    <div class="modal-image-container" data-viewer-container>
+      <img class="preview-image modal-preview-img" data-viewer-image src="${screenshots[0].src}" alt="${project.folder} screenshot" title="Click to toggle Full Size">
     </div>
     ${thumbsStrip}
     <div class="tag-row">${project.tags.map(tag => `<span>${tag}</span>`).join("")}</div>
     <p>${project.body}</p>
     <ul class="xp-list">${project.features.map(feature => `<li>✓ ${feature}</li>`).join("")}</ul>
     ${terminal}
-  `, { w: 800, h: 640 });
+  `, { w: 900, h: 680 });
 
-  const win = state.windows.get(project.id);
+  if (alreadyOpen && win.dataset.viewerBound === "true") return;
+  win.dataset.viewerBound = "true";
+
+  const container = $("[data-viewer-container]", win);
   const image = $("[data-viewer-image]", win);
   const badge = $("[data-viewer-info]", win);
+  const zoomBtn = $('[data-viewer="zoom"]', win);
   let index = 0;
+
+  const toggleZoom = () => {
+    if (!container) return;
+    const isZoomed = container.classList.toggle("zoomed");
+    if (zoomBtn) zoomBtn.textContent = isZoomed ? "🔎 Fit View" : "🔍 Full Size";
+  };
 
   const updateShot = (newIndex) => {
     index = (newIndex + screenshots.length) % screenshots.length;
@@ -1647,8 +1802,11 @@ Dashboard: streamlit run app.py</pre>`
       if (button.dataset.viewer === "prev") updateShot(index - 1);
       if (button.dataset.viewer === "next") updateShot(index + 1);
       if (button.dataset.viewer === "home") updateShot(0);
+      if (button.dataset.viewer === "zoom") toggleZoom();
     });
   });
+
+  image?.addEventListener("click", toggleZoom);
 
   win.querySelectorAll(".modal-thumbs .shot-thumb").forEach(thumb => {
     thumb.addEventListener("click", () => {
@@ -1658,20 +1816,36 @@ Dashboard: streamlit run app.py</pre>`
 }
 
 function openContact() {
-  windowTemplate("contact", "Contact Me.exe", `
-    <div class="xp-toolbar"><button class="xp-button">New Contact</button><button class="xp-button">Send Mail</button></div>
+  const win = windowTemplate("contact", "Contact Me.exe", `
+    <div class="xp-toolbar">
+      <button class="xp-button" type="button" data-contact-focus>New Contact</button>
+      <a class="xp-button" href="${gmailComposeUrl()}" target="_blank" rel="noopener noreferrer">Send Mail</a>
+    </div>
     <div class="address-grid">
-      <div class="xp-panel"><strong>Email:</strong> <a href="mailto:atulsp48@gmail.com">atulsp48@gmail.com</a></div>
+      <div class="xp-panel"><strong>Location:</strong> Pune, Maharashtra, India</div>
+      <div class="xp-panel"><strong>Email:</strong> <a href="${gmailComposeUrl()}" target="_blank" rel="noopener noreferrer">${EMAIL_ADDRESS}</a></div>
       <div class="xp-panel"><strong>Phone:</strong> <a href="tel:+919579238960">+91 9579238960</a></div>
       <div class="xp-panel"><strong>LinkedIn:</strong> <a target="_blank" href="https://linkedin.com/in/atul-pachnure">linkedin.com/in/atul-pachnure</a></div>
       <div class="xp-panel"><strong>GitHub:</strong> <a target="_blank" href="https://github.com/chinnu48">github.com/chinnu48</a></div>
-      <form class="xp-panel" onsubmit="event.preventDefault(); alert('Message saved to Outbox.exe');">
-        <label class="xp-field">Name<input placeholder="Recruiter Name"></label>
-        <label class="xp-field">Message<textarea rows="4" placeholder="Let's talk about a backend role..."></textarea></label>
-        <button class="xp-button" type="submit">Send</button>
+      <form class="xp-panel" id="contactGmailForm">
+        <label class="xp-field">Name<input id="contactName" placeholder="Recruiter Name"></label>
+        <label class="xp-field">Message<textarea id="contactMessage" rows="4" placeholder="Let's talk about a Data Analyst / Power BI Developer role..."></textarea></label>
+        <button class="xp-button" type="submit">Send via Gmail</button>
       </form>
     </div>
-  `, { w: 650, h: 560 });
+  `, { w: 650, h: 590 });
+
+  $("[data-contact-focus]", win)?.addEventListener("click", () => {
+    $("#contactName", win)?.focus();
+  });
+
+  $("#contactGmailForm", win)?.addEventListener("submit", event => {
+    event.preventDefault();
+    const senderName = ($("#contactName", win)?.value || "").trim();
+    const message = ($("#contactMessage", win)?.value || "").trim();
+    const subject = senderName ? `Portfolio Inquiry from ${senderName}` : "Portfolio Inquiry";
+    window.open(gmailComposeUrl(subject, message), "_blank", "noopener,noreferrer");
+  });
 }
 
 function openSocial() {
@@ -1682,7 +1856,7 @@ function openSocial() {
       <h2>Social Links</h2>
       <p><a target="_blank" href="https://github.com/chinnu48">GitHub - github.com/chinnu48</a></p>
       <p><a target="_blank" href="https://linkedin.com/in/atul-pachnure">LinkedIn - linkedin.com/in/atul-pachnure</a></p>
-      <p><a href="mailto:atulsp48@gmail.com">Email - atulsp48@gmail.com</a></p>
+      <p><a target="_blank" rel="noopener noreferrer" href="${gmailComposeUrl()}">Email - ${EMAIL_ADDRESS}</a></p>
     </div>
   `, { w: 620, h: 370 });
 }
@@ -1705,8 +1879,8 @@ function openWinver() {
     <div class="xp-panel">
       <h2>Windows XP Professional</h2>
       <p><strong>Atul Pachnure Edition</strong></p>
-      <p>Version 2026 · Data Analyst & Python Developer build</p>
-      <p>Experience: 2.5+ years | Current: Wipro Limited</p>
+      <p>Version 2026 · Data Analyst &amp; Power BI Developer build</p>
+      <p>Experience: 2.5+ years | Current: Wipro Limited (Pune, India)</p>
       <p>This portfolio is licensed for recruiter exploration.</p>
     </div>
   `, { w: 450, h: 290 });
@@ -1756,15 +1930,15 @@ function unlockDeveloperMode() {
     <pre class="terminal">Developer Mode unlocked.
 
 Additional Stats:
-- Experience: 2.5+ years in Data Analytics & BI
-- Current Role: Data Analyst @ Wipro Limited (Jan 2024 - Present)
-- Primary Stack: SQL, Python, Power BI, Tableau, Advanced Excel, DAX, Power Query, ETL
-- Databases: PostgreSQL, MySQL, SQLite, MongoDB
-- Methodologies: Agile, Scrum, SDLC, Data Governance
+- Role: Data Analyst & Power BI Developer (2.5+ years experience)
+- Current Role: Data Analyst @ Wipro Limited, Pune (Jan 2024 - Present)
+- BI & Analytics: Power BI (DAX, Power Query), Tableau, Advanced Excel (Pivot Tables), Data Modeling, KPI Development
+- Languages & Databases: Python (Pandas, NumPy, Scikit-learn), SQL, PL/SQL, PostgreSQL, MySQL, SQLite, MongoDB
+- Methodologies & Tools: EDA, Cohort Analysis, RFM Segmentation, Git/GitHub, Streamlit, REST APIs, Agile
 
 C:\\Users\\Atul\\Metrics&gt; status --ready
 Full-time readiness: TRUE</pre>
-  `, { w: 640, h: 440 });
+  `, { w: 680, h: 440 });
 }
 
 function setupStartMenu() {
@@ -1826,6 +2000,10 @@ document.addEventListener("DOMContentLoaded", () => {
   setupTray();
   setupClock();
   setupKonami();
+
+  window.addEventListener("resize", () => {
+    state.windows.forEach(win => fitWindowToBounds(win));
+  });
 
   document.addEventListener("click", event => {
     const openBtn = event.target.closest("[data-open]");
